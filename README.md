@@ -1,9 +1,10 @@
 # ichava/icon-sets-twemoji
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-twemoji)](https://packagist.org/packages/ichava/icon-sets-twemoji)
 [![Tests](https://github.com/ichava/icon-sets-twemoji/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-twemoji/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-twemoji/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-twemoji/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-twemoji` is not on Packagist, and installs come from the GitHub tags.
 
 > Emoji for the Ichava Laravel icon ecosystem: 3,444 Twemoji SVGs.
 
